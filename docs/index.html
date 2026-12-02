@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer"><meta name="color-scheme" content="light">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src data:; media-src blob:; connect-src 'self' https: http://localhost:* http://127.0.0.1:*; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <title>Студия озвучки · Савцов</title><link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./styles.css"><script defer src="./config.js"></script><script defer src="./app.js"></script>
+</head>
+<body>
+  <header class="top wrap"><div class="brand"><svg width="31" height="31" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="currentColor"/><path d="M7 16h3m2-5v10m4-14v18m4-15v12m4-8v4" fill="none" stroke="#c8e8a4" stroke-width="2" stroke-linecap="round"/></svg> САВЦОВ<span class="dot">/</span><span class="brand-label">СТУДИЯ</span></div><span class="format">АУДИО · MP3</span></header>
+  <main class="wrap">
+    <section class="intro"><div class="eyebrow"><span class="accent-line"></span> ИНСТРУМЕНТ ДЛЯ REELS</div><h1>Студия озвучки</h1><p>Из сценария в MP3 твоим голосом. Готовый файл можно передать в Gemini.</p></section>
+    <noscript><p class="notice">Для работы студии включи JavaScript.</p></noscript>
+    <div class="grid">
+      <section class="card script" aria-labelledby="script-heading"><div class="section-caption"><span>01 / СЦЕНАРИЙ</span><span class="rule"></span></div><h2 id="script-heading"><label for="text">Текст озвучки</label></h2><p class="hint">Вставь утверждённый текст целиком или один блок.</p><textarea id="text" placeholder="Здесь начинается твой ролик…" aria-describedby="count" spellcheck="true"></textarea><div class="script-foot" id="count"><span id="chars">0 символов</span><span id="limit"></span></div></section>
+      <section class="card setup" aria-labelledby="voice-heading"><div class="section-caption"><span>02 / ГОЛОС</span><span class="rule"></span></div><h2 id="voice-heading">Запись</h2><div class="access"><label for="token">Код доступа к студии</label><div class="token-row"><input id="token" type="password" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="Не ключ ElevenLabs"><button class="outline" id="connect" type="button">Подключить</button></div><p class="micro" id="connection" role="status">Код хранится только до закрытия страницы.</p></div><label for="voice">Голос ElevenLabs</label><select id="voice" disabled><option value="">Сначала подключи студию</option></select><button class="primary" id="generate" type="button" disabled><svg aria-hidden="true" width="17" height="17" viewBox="0 0 20 20"><path d="M6 3.5v13L16 10Z" fill="currentColor"/></svg><span>Создать озвучку</span></button><p class="micro">Каждый запуск, в том числе повторный дубль, расходует кредиты ElevenLabs.</p></section>
+      <section class="card result" aria-labelledby="out-heading"><div class="section-caption"><span>03 / ЭКСПОРТ</span><span class="rule"></span><span>MP3</span></div><h2 id="out-heading">Готовая дорожка</h2><p id="status" class="hint" role="status">После генерации здесь появится плеер и кнопка скачивания.</p><div id="output" hidden><audio id="audio" controls preload="metadata" aria-label="Прослушать готовую озвучку"></audio><div class="actions"><a id="download" class="download">Скачать MP3 <span aria-hidden="true">↓</span></a><button type="button" class="outline" id="share" hidden>Поделиться MP3</button></div><p class="micro">В Gemini прикрепи скачанный MP3 к сообщению монтажёру. Ничего не отправляется автоматически.</p></div></section>
+    </div>
+  </main><footer class="wrap">Студия Савцова <span>Голосовая дорожка для монтажа</span></footer>
+</body></html>
